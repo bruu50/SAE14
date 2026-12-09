@@ -1,6 +1,6 @@
 projet-gastronomie/
 │
-├── accueil.html               ACCUEIL
+├── index.html               ACCUEIL
 ├──a_propos_de_moi.html        1.1 A propos de moi
 ├── regions.html               1.2 Spécialités régionales
 ├── patrimoine.html            1.3 Patrimoine
