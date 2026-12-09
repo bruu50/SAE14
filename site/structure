@@ -1,0 +1,9 @@
+projet-gastronomie/
+│
+├── index.html                 Accueil et présentation du WBS
+├── regions.html               1.2 Spécialités régionales
+├── patrimoine.html            1.5 Transmission du patrimoine
+│
+└── css/
+    └── style.css              Style commun à toutes les pages
+    
